@@ -1,0 +1,10 @@
+```python
+import random
+
+x = random.randint(1, 100)
+y = random.randint(1, 100)
+
+result = x + y
+
+print(f"The sum of {x} and {y} is: {result}")
+```
